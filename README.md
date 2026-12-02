@@ -1,4 +1,6 @@
-# LEFTUPN · Punto Muerto
+# LEFT4UPN2 · LEFTUPN Punto Muerto
+
+leftcito
 
 Proyecto autónomo del juego en primera persona. Esta carpeta contiene su código, dependencias instaladas, mapa final JSON 20, modelos GLB, portadas, audio y workflow de GitHub Pages. No necesita las carpetas del editor ni del recorrido original.
 
